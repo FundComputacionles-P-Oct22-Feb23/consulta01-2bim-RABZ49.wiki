@@ -1,2 +1,3 @@
 ![image](https://user-images.githubusercontent.com/115649439/213274676-2a2c0beb-64b2-4372-a445-e31850a80847.png)
 ![image](https://user-images.githubusercontent.com/115649439/213274686-374b471f-5c4a-43c7-9c01-5a5c47a0d001.png)
+**## Para una mejor calidad se puede ingresar a al siguiente enlace:**[Las versiones de la distribución de GNU/Linux Debian](https://www.canva.com/design/DAFYCsm_Zcc/3PuTDsa6ivnrUJwmSIybOw/view?utm_content=DAFYCsm_Zcc&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
