@@ -4,3 +4,4 @@
 ![image](https://user-images.githubusercontent.com/115649439/213342420-8f29afff-1669-4b94-9d65-feb81e81b358.png)
 ![image](https://user-images.githubusercontent.com/115649439/213342436-c863f9fe-5b45-4cc9-955a-a64cb485887d.png)
 ![image](https://user-images.githubusercontent.com/115649439/213342450-1f756be8-7888-4784-84ad-12b9d0cd3bb2.png)
+## Para una mejor calidad se puede ingresar a al siguiente enlace:[las versiones de la distribución de MacOs](https://www.canva.com/design/DAFYEo7JYUI/gx4M_CaP7uc3F8Ek2S47CQ/view?utm_content=DAFYEo7JYUI&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink#6)
